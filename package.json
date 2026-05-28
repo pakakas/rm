@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/rm",
+  "version": "1.0.0",
+  "description": "Remove files or directories with workspace security",
+  "main": "rm.ts",
+  "bin": {
+    "rm": "rm.ts"
+  },
+  "license": "ISC"
+}
